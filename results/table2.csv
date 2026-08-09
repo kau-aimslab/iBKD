@@ -1,0 +1,10 @@
+grid_handling,method,transfer_operator,CIFAR-100,Flowers-102,Chaoyang
+baseline,Vanilla DeiT-Ti,-,65.08,50.06,82.00
+discard,KD,Logits,69.10,48.95,74.05
+discard,CRD,Pooled contrastive,68.59,49.06,79.85
+discard,OFA,Logit-space projection,67.73,46.41,78.03
+partial,ReviewKD,Convolutional projector,75.65,61.88,82.75
+partial,MGD,Masked convolutional projector,75.68,54.66,81.81
+preserve,LG,Direct match (static),77.38,67.02,83.26
+preserve,ALG,Scheduled match (static),81.98,68.54,83.50
+preserve,iBKD (Ours),"Grid-space, learnable",82.42,70.31,86.35

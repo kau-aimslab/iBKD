@@ -1,0 +1,20 @@
+.DS_Store
+.idea/
+.vscode/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+data/
+outputs/
+tmp/
+wandb/
+runs/
+*.log
+
+# Generated student checkpoints are intentionally excluded.
+student_best.pt
+student_latest.pt

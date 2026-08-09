@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "model": "CIFAR-style ResNet56",
+  "input_resolution": 32,
+  "selection_policy": "Fixed sanitized teacher checkpoint bundled with the compact iBKD release.",
+  "teachers": {
+    "cifar100": {
+      "dataset": "CIFAR-100",
+      "checkpoint": "cifar100/teacher_resnet56_cifar100_32_best.pt",
+      "selected_kind": "best",
+      "epoch": 300,
+      "top1": 71.91,
+      "paper_reference_top1": 70.43,
+      "num_classes": 100,
+      "input_resolution": 32,
+      "model_name": "ResNet56",
+      "feature_channels": [16, 32, 64],
+      "feature_spatial_sizes": [32, 16, 8],
+      "sha256": "fccc653f103a7f2d21b3c8a0a1a572c3722efa41be2c590bf85e984fe292bc45"
+    }
+  }
+}
