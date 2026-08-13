@@ -1,6 +1,6 @@
 # Datasets
 
-The submitted paper evaluates:
+The paper evaluates:
 
 | Dataset | Classes | Train images | Test images | Released loader |
 |---|---:|---:|---:|---|
@@ -11,4 +11,4 @@ The submitted paper evaluates:
 | CUB-200-2011 | 200 | 5,994 | 5,794 | Not yet included |
 | Tiny-ImageNet | 200 | 100,000 | Official validation split | Not yet included |
 
-No dataset images are redistributed. The released CIFAR-100 entry point downloads and verifies CIFAR-100 under the directory supplied with `--data-dir`. Users are responsible for complying with each dataset's license and terms.
+Dataset images are not included in this repository. The released CIFAR-100 entry point downloads and verifies CIFAR-100 under the directory supplied with `--data-dir`. Users are responsible for complying with each dataset's license and terms.

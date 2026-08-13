@@ -321,7 +321,7 @@ def parse_args() -> argparse.Namespace:
         choices=("teacher", "larger"),
         default="teacher",
         help=(
-            "teacher follows the submitted paper by restoring student features "
+            "teacher follows the paper by restoring student features "
             "onto the teacher grid; larger retains the supplied-source diagnostic."
         ),
     )
@@ -355,7 +355,7 @@ def parse_args() -> argparse.Namespace:
         "--amp",
         default=True,
         action=argparse.BooleanOptionalAction,
-        help="Use mixed precision on CUDA, as reported in the submitted paper.",
+        help="Use mixed precision on CUDA, as reported in the paper.",
     )
     return parser.parse_args()
 
@@ -422,7 +422,7 @@ def finalize_args(args: argparse.Namespace) -> None:
     if args.min_lr > args.lr:
         raise ValueError("--min-lr must not exceed --lr")
     if args.base_protocol == "lg_official" and args.dataset != "cifar100":
-        raise ValueError("This submission package supports CIFAR-100 only")
+        raise ValueError("This release currently supports CIFAR-100 only")
     if args.image_size != 224:
         raise ValueError("The fixed dataset protocols require --image-size 224")
     if args.teacher_image_size != 32:
@@ -507,7 +507,7 @@ def build_native_teacher_audit_loader(
 
     transform = official_test_transform()
     if args.dataset != "cifar100":
-        raise ValueError("This submission package supports CIFAR-100 only.")
+        raise ValueError("This release currently supports CIFAR-100 only.")
     dataset: Dataset[Any] = CIFAR100(
         root=args.data_dir,
         train=False,
@@ -964,7 +964,7 @@ def main() -> None:
     )
     align_ratio = 1.0 - args.fusion_ratio
     log(
-        "[REPRO_STATUS] Submitted-paper default: lambda=0.25; "
+        "[REPRO_STATUS] Paper default: lambda=0.25; "
         f"active lambda={args.fusion_ratio:g}, ALG beta=2.5, "
         "tau=-0.02 and 50-epoch smoothing, all-block aggregation, 1x1 "
         "projection/QKV, bilinear grid alignment, 5x5 deformable attention, "

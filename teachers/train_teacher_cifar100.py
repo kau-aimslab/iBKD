@@ -378,7 +378,7 @@ def download_archive(url: str, destination: Path, source_name: str) -> None:
     request = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "Mozilla/5.0 (compatible; anonymous-research-code/1.0)",
+            "User-Agent": "Mozilla/5.0 (compatible; ibkd-reproducibility/1.0)",
             "Accept-Encoding": "identity",
         },
     )

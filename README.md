@@ -2,9 +2,6 @@
 
 ### Transferring Convolutional Inductive Bias to Vision Transformers under Data Scarcity
 
-> [!IMPORTANT]
-> This is a private, pre-release reproducibility repository for an anonymous submission. Do not redistribute the code, figures, results, or manuscript-derived content until the authors approve a public release.
-
 <p align="center">
   <img src="assets/figures/ibkd-overview.jpg" alt="Overview of iBKD and the Inductive Bias Attention Module" width="100%">
 </p>
@@ -26,7 +23,7 @@ Vision Transformers underperform convolutional networks when training data is sc
 
 ## Experimental Setup
 
-The submitted paper evaluates six data-scarce benchmarks: CIFAR-10, CIFAR-100, Flowers-102, Chaoyang, CUB-200, and Tiny-ImageNet. ResNet-56 is used as the teacher for CIFAR, Flowers-102, Chaoyang, and CUB-200; Tiny-ImageNet uses ResNet-50 with a `3x3` stem and no initial max-pooling. All teachers and students are trained from scratch without external pretraining.
+The paper evaluates six data-scarce benchmarks: CIFAR-10, CIFAR-100, Flowers-102, Chaoyang, CUB-200, and Tiny-ImageNet. ResNet-56 is used as the teacher for CIFAR, Flowers-102, Chaoyang, and CUB-200; Tiny-ImageNet uses ResNet-50 with a `3x3` stem and no initial max-pooling. All teachers and students are trained from scratch without external pretraining.
 
 The student set contains DeiT-Ti, T2T-ViT-7/14, PiT, PVTv2, CvT, and ConViT. Student training uses AdamW with learning rate `5e-4`, weight decay `0.05`, cosine scheduling, label smoothing `0.1`, mixed precision, `224x224` student inputs, and `32x32` teacher inputs. The main iBKD loss uses `lambda=0.25`, a four-head fusion module, and `5x5` deformable spatial attention. Unless otherwise noted, paper results are means over seeds `{1, 2, 3}` on one NVIDIA H200 GPU.
 
@@ -75,7 +72,7 @@ Generated directories contain `student_best.pt`, `student_latest.pt`, and `summa
 
 ## Results
 
-The following values are transcribed from the submitted manuscript. Machine-readable copies are available in [`results/table1.csv`](results/table1.csv) and [`results/table2.csv`](results/table2.csv).
+The following values are transcribed from the paper. Machine-readable copies are available in [`results/table1.csv`](results/table1.csv) and [`results/table2.csv`](results/table2.csv).
 
 ### Table 1. Comparison with Locality-Guidance Methods
 
@@ -126,4 +123,4 @@ Top-1 accuracy (%) with the same ResNet-56 teacher and DeiT-Ti student. Underlin
 
 ## Citation
 
-Citation information will be added after the review/publication decision. Until then, please do not cite or publicly redistribute this anonymous submission.
+Citation metadata will be added here when it becomes available.

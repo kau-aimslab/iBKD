@@ -201,7 +201,7 @@ def build_main_loaders_with_final_test(
     )
 
     if args.dataset != "cifar100":
-        raise ValueError("This submission package supports CIFAR-100 only.")
+        raise ValueError("This release currently supports CIFAR-100 only.")
 
     from teachers.train_teacher_cifar100 import ensure_cifar100
 

@@ -17,4 +17,4 @@ python teachers/train_teacher_cifar100.py \
   --num-workers 4
 ```
 
-The packaged checkpoint is a sanitized reproducibility artifact. See [`../docs/REPRODUCIBILITY.md`](../docs/REPRODUCIBILITY.md) for its relationship to the teacher accuracy reported in the manuscript.
+The packaged checkpoint is a reproducibility artifact. See [`../docs/REPRODUCIBILITY.md`](../docs/REPRODUCIBILITY.md) for its relationship to the teacher accuracy reported in the paper.

@@ -2,7 +2,7 @@
   "version": 1,
   "model": "CIFAR-style ResNet56",
   "input_resolution": 32,
-  "selection_policy": "Fixed sanitized teacher checkpoint bundled with the compact iBKD release.",
+  "selection_policy": "Fixed teacher checkpoint bundled with the compact iBKD release.",
   "teachers": {
     "cifar100": {
       "dataset": "CIFAR-100",

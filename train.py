@@ -12,7 +12,7 @@ if str(REPOSITORY_ROOT) not in sys.path:
     sys.path.insert(0, str(REPOSITORY_ROOT))
 
 
-# Defaults follow the submitted-paper setting for the released CIFAR-100 path.
+# Defaults follow the paper setting for the released CIFAR-100 path.
 PROTOCOL_DEFAULTS = (
     ("--protocol-name", "cifar100_deit_ti_ibkd_paper"),
     ("--student-epochs", "300"),
