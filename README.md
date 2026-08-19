@@ -123,4 +123,13 @@ Top-1 accuracy (%) with the same ResNet-56 teacher and DeiT-Ti student. Underlin
 
 ## Citation
 
-Citation metadata will be added here when it becomes available.
+If iBKD is useful or relevant to your research, please kindly recognize our contributions by citing our paper:
+
+```bibtex
+@article{choi2026grid,
+  title={Grid-Preserving Knowledge Distillation: Transferring Convolutional Inductive Bias to Vision Transformers under Data Scarcity},
+  author={Choi, Junyong and Park, Cheolhyeon and Cho, Jaehoon},
+  journal={arXiv preprint arXiv:2608.10723},
+  year={2026}
+}
+```
